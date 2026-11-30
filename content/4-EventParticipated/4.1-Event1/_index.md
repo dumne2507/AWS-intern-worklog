@@ -18,7 +18,7 @@ The core message running throughout the entire session was clear and practical: 
 
 * **Program:** First Cloud Journey (FCAJ) AI Technical Workshop
 * **Topic:** Building Amazon Bedrock Agents from Prototype to Production*
-* **Time:** Morning session (wrapped up around 12:00 PM)
+* **Date:** Saturday Morning, November 14, 2026
 * **Participants:** Over 100 students and interns
 * **Role:** Attendee
 

@@ -8,7 +8,7 @@ pre: " <b> 4.1. </b> "
 
 # AWS Cloud Mastery: Xây dựng Amazon Bedrock Agent từ Prototype đến Production
 
-Tham gia buổi workshop chuyên đề thuộc chương trình **First Cloud Journey (FCJ) AI**, mình có dịp ngồi cùng hơn một trăm bạn sinh viên và thực tập sinh trong không khí rất sôi nổi và tập trung. Chương trình được dẫn dắt theo bốn phần nối tiếp nhau khá chặt chẽ, bắt đầu từ khoảng cách giữa làm AI thử nghiệm và vận hành thực tế (**The Gap**), đi qua bốn trụ cột kỹ thuật ngoài Model (**The Four Pillars**), đến kiến trúc giải pháp trên AWS (**The AWS Answer**), và khép lại bằng định hướng tương lai cho Agentic AI với **Amazon Bedrock AgentCore** (**The Road Ahead**).
+Tham gia buổi workshop chuyên đề thuộc chương trình **First Cloud Journey (FCAJ) AI**, mình có dịp ngồi cùng hơn một trăm bạn sinh viên và thực tập sinh trong không khí rất sôi nổi và tập trung. Chương trình được dẫn dắt theo bốn phần nối tiếp nhau khá chặt chẽ, bắt đầu từ khoảng cách giữa làm AI thử nghiệm và vận hành thực tế (**The Gap**), đi qua bốn trụ cột kỹ thuật ngoài Model (**The Four Pillars**), đến kiến trúc giải pháp trên AWS (**The AWS Answer**), và khép lại bằng định hướng tương lai cho Agentic AI với **Amazon Bedrock AgentCore** (**The Road Ahead**).
 
 Xuyên suốt cả buổi là một thông điệp rất thực tế: lên được một bản thiết kế AI hay một bản thử nghiệm giúp tăng năng suất mới chỉ là bước khởi đầu, còn để AI thực sự chạy ổn định trên môi trường Production lại là cả một bài toán lớn về hạ tầng, bảo mật và vận hành.
 

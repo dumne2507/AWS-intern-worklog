@@ -6,16 +6,6 @@ chapter: false
 pre: "<b>7.</b>"
 ---
 
-## Intern Details
-- **Name:** Nguyễn Mạnh Dũng
-- **Phone:** 0396995851
-- **Email:** nguyenmanhdung1234567890@gmail.com
-- **University:** FPT University
-- **Major:** Information Assurance (Cybersecurity)
-- **Company:** Amazon Web Services Vietnam Co., Ltd.
-- **Position:** FCAJ Cloud Intern
-- **Duration:** 14 September 2026 – 14 December 2026
-
 ## Feedback
 
 1. **Work Environment**
@@ -23,6 +13,7 @@ pre: "<b>7.</b>"
 
 2. **Mentor & Team Admin Support**
    Mentors provided detailed guidance, explaining concepts clearly whenever I was uncertain and constantly encouraged me to ask questions. The team admins facilitated paperwork, documentation, and created conditions for smooth work. I truly appreciate the mentors' diligent and meticulous approach, even after hours they still responded to my queries.
+   In addition, my skills in reading English documentation, presenting ideas, designing AWS architecture diagrams, and reporting project results have improved significantly. These skills will serve as an important foundation, helping me adapt more effectively to a professional working environment after graduation.
 
 3. **Job Fit with Academic Background**
    The tasks assigned matched my university knowledge and also introduced new areas I had never encountered before. This allowed me to reinforce my foundational knowledge while acquiring practical skills.

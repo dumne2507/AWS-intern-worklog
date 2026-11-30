@@ -5,17 +5,6 @@ weight: 7
 chapter: false
 pre: "<b>7.</b>"
 ---
-
-## Thông tin thực tập sinh
-- **Tên:** Nguyễn Mạnh Dũng
-- **SĐT:** 0396995851
-- **Email:** nguyenmanhdung1234567890@gmail.com
-- **Trường:** Đại học FPT
-- **Chuyên ngành:** Information Assurance (Cybersecurity)
-- **Công ty:** Amazon Web Services Vietnam Co., Ltd.
-- **Vị trí:** FCAJ Cloud Intern
-- **Thời gian:** 14/9/2026 – 14/12/2026
-
 ## Phản hồi
 
 1. **Môi trường làm việc**
@@ -23,6 +12,7 @@ pre: "<b>7.</b>"
 
 2. **Sự hỗ trợ của mentor / team admin**
    Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình rất trân trọng cách làm việc nghiêm túc, cẩn thận của các mentor, dù ngoài giờ vẫn trả lời câu hỏi.
+   Bên cạnh đó, kỹ năng đọc tài liệu tiếng Anh, trình bày ý tưởng, xây dựng sơ đồ kiến trúc AWS và báo cáo kết quả dự án của em cũng được cải thiện đáng kể. Những kỹ năng này sẽ là nền tảng quan trọng giúp em thích nghi tốt hơn với môi trường làm việc chuyên nghiệp sau khi tốt nghiệp.
 
 3. **Sự phù hợp giữa công việc và chuyên ngành**
    Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
@@ -30,4 +20,4 @@ pre: "<b>7.</b>"
 4. **Cơ hội học hỏi & phát triển kỹ năng**
    Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp.
 
-![Event photo](/images/7-Feedback/event-feedback.jpg){.center}
+![Event photo](/images/7-Feedback/event-feedback.jpg)

@@ -18,6 +18,4 @@ pre: "<b>7.</b>"
    Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
 
 4. **Cơ hội học hỏi & phát triển kỹ năng**
-   Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp.
-
-![Event photo](/images/7-Feedback/event-feedback.jpg)
+   Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp. Được kêt nối và trao đổi kiến thức với các bạn đến từ trường khác và hiểu thêm về ngành của mình và những dự tính trong tương lai

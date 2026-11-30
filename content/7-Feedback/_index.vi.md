@@ -30,12 +30,4 @@ pre: "<b>7.</b>"
 4. **Cơ hội học hỏi & phát triển kỹ năng**
    Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp.
 
----
-
-### Reflection
-- **Bạn thích nhất gì ở kỳ thực tập?**
-  *[Câu trả lời của bạn]*
-- **Bạn có giới thiệu thực tập này cho bạn bè không? Tại sao?**
-  *[Câu trả lời của bạn]*
-
 ![Event photo](/images/7-Feedback/event-feedback.jpg){.center}

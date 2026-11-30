@@ -8,7 +8,7 @@ pre: " <b> 4.1. </b> "
 
 # AWS Cloud Mastery: Building Amazon Bedrock Agents from Prototype to Production
 
-Attending this technical workshop under the **First Cloud Journey (FCJ) AI** program, I sat alongside more than a hundred fellow students and interns in a lively, focused atmosphere. The agenda was tightly structured into four consecutive parts: starting with the gap between experimental AI and real-world operations (**The Gap**), moving through the four engineering pillars beyond the model (**The Four Pillars**), walking through a complete solution architecture on AWS (**The AWS Answer**), and concluding with the future of Agentic AI powered by **Amazon Bedrock AgentCore** (**The Road Ahead**).
+Attending this technical workshop under the **First Cloud Journey (FCAJ) AI** program, I sat alongside more than a hundred fellow students and interns in a lively, focused atmosphere. The agenda was tightly structured into four consecutive parts: starting with the gap between experimental AI and real-world operations (**The Gap**), moving through the four engineering pillars beyond the model (**The Four Pillars**), walking through a complete solution architecture on AWS (**The AWS Answer**), and concluding with the future of Agentic AI powered by **Amazon Bedrock AgentCore** (**The Road Ahead**).
 
 The core message running throughout the entire session was clear and practical: designing an AI blueprint or building a productivity-boosting prototype is only the starting point — running AI reliably in Production is a major engineering challenge spanning infrastructure, security, and operations.
 

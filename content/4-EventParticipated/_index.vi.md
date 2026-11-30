@@ -10,9 +10,10 @@ Trong suốt quá trình thực tập tại chương trình **First Cloud AI Jou
 
 ### [Event 1:AWS Cloud Mastery: Xây dựng Amazon Bedrock Agent từ Prototype đến Production](4.1-Event1/)
 
-* **Tên sự kiện:** AWS Cloud Mastery: Xây dựng Amazon Bedrock Agent từ Prototype đến Production
-* **Chương trình:** Workshop chuyên đề thuộc chương trình First Cloud Journey (FCAJ) AI
-* **Thời gian:** Buổi sáng (kết thúc vào khoảng 12:00 trưa), trong kỳ thực tập FCAJ (09/2026 – 12/2026)
-* **Quy mô:** Hơn 100 sinh viên và thực tập sinh tham dự
-* **Vai trò trong sự kiện:** Người tham dự
-* **Nội dung trọng tâm:** Khoảng cách giữa Academic AI và Enterprise AI, Bốn trụ cột kỹ thuật ngoài Model (Security, Reliability, Scalability, Cost Optimization), Kiến trúc tham khảo triển khai AI Agent trên AWS, và Amazon Bedrock AgentCore kết hợp Strands Agents SDK.
+* **Chương trình:** Workshop chuyên đề thuộc chương trình First Cloud AI Journey (FCAJ)
+* **Chủ đề:** Xây dựng Amazon Bedrock Agent từ Prototype đến Production
+* **Thời gian:** Sáng thứ Bảy, ngày 14/11/2026
+* **Vai trò:** Người tham dự
+* **Địa điểm:** Văn phòng AWS Việt Nam (TP. Hồ Chí Minh)
+* **Diễn giả:** Nguyễn Lâm Anh, Trần Phương Huyền, Phúc Khang, Huỳnh An Khương, Nguyễn Quốc Bảo (Thành viên AWS First Cloud AI Journey – FCAJ)
+* **Đơn vị tổ chức:** AWS First Cloud AI Journey (FCAJ) & AWS Study Group

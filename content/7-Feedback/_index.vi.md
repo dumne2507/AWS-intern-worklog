@@ -1,6 +1,6 @@
 ---
 title: "Chia sẻ và phản hồi"
-date: 2026-12-15
+date: 2026-11-30
 weight: 7
 chapter: false
 pre: "<b>7.</b>"

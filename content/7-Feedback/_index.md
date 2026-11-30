@@ -30,12 +30,4 @@ pre: "<b>7.</b>"
 4. **Learning & Skill Development Opportunities**
    Throughout the internship I learned many new skills such as project management tools, teamwork, and effective communication.
 
----
-
-### Reflection
-- **What did you like most about the internship?**
-  *[Your answer here]*
-- **Would you recommend this internship to a friend? Why?**
-  *[Your answer here]*
-
 ![Event photo](/images/7-Feedback/event-feedback.jpg){.center}

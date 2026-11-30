@@ -16,11 +16,13 @@ The core message running throughout the entire session was clear and practical: 
 
 ### Event Overview
 
-* **Program:** First Cloud Journey (FCAJ) AI Technical Workshop
-* **Topic:** Building Amazon Bedrock Agents from Prototype to Production*
-* **Date:** Saturday Morning, November 14, 2026
-* **Participants:** Over 100 students and interns
+* **Program:** Specialized Workshop under the First Cloud AI Journey (FCAJ) Program
+* **Topic:** Building Amazon Bedrock Agents: From Prototype to Production
+* **Date and Time:** Saturday Morning, November 14, 2026
 * **Role:** Attendee
+* **Location:** AWS Vietnam Office, Ho Chi Minh City, Vietnam
+* **Speakers:** Nguyen Lam Anh, Tran Phuong Huyen, Phuc Khang, Huynh An Khuong, and Nguyen Quoc Bao (Members of the AWS First Cloud AI Journey - FCAJ Program)
+* **Organizers:** AWS First Cloud AI Journey (FCAJ) & AWS Study Group
 
 ---
 

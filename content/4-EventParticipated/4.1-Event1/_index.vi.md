@@ -17,7 +17,7 @@ Xuyên suốt cả buổi là một thông điệp rất thực tế: lên đư�
 ### Thông tin chung
 
 * **Chương trình:** Workshop chuyên đề thuộc chương trình First Cloud Journey (FCAJ) AI
-* **Chủ đề:** Hành trình từ bản thiết kế AI đến hệ thống Production thực thụ với Amazon Bedrock & AgentCore
+* **Chủ đề:** Xây dựng Amazon Bedrock Agent từ Prototype đến Production
 * **Thời gian:** Buổi sáng (kết thúc vào khoảng 12 giờ trưa)
 * **Quy mô:** Hơn 100 sinh viên và thực tập sinh tham gia
 * **Vai trò:** Người tham dự

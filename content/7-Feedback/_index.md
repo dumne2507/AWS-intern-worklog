@@ -19,6 +19,4 @@ pre: "<b>7.</b>"
    The tasks assigned matched my university knowledge and also introduced new areas I had never encountered before. This allowed me to reinforce my foundational knowledge while acquiring practical skills.
 
 4. **Learning & Skill Development Opportunities**
-   Throughout the internship I learned many new skills such as project management tools, teamwork, and effective communication.
-
-![Event photo](/images/7-Feedback/event-feedback.jpg)
+   Throughout the internship I learned many new skills such as project management tools, teamwork, and effective communication.I also had the opportunity to connect and exchange knowledge with students from other universities. This experience helped me gain deeper insights into my field of study and better understand my future career aspirations and plans.

@@ -16,12 +16,13 @@ Xuyên suốt cả buổi là một thông điệp rất thực tế: lên đư�
 
 ### Thông tin chung
 
-* **Chương trình:** Workshop chuyên đề thuộc chương trình First Cloud Journey (FCAJ) AI
+* **Chương trình:** Workshop chuyên đề thuộc chương trình First Cloud AI Journey (FCAJ)
 * **Chủ đề:** Xây dựng Amazon Bedrock Agent từ Prototype đến Production
-* **Thời gian:** Buổi sáng (kết thúc vào khoảng 12 giờ trưa)
-* **Quy mô:** Hơn 100 sinh viên và thực tập sinh tham gia
+* **Thời gian:**  Sáng thứ Bảy, ngày 14/11/2026
 * **Vai trò:** Người tham dự
-
+* **Địa điểm:** Văn phòng AWS Việt Nam (TP. Hồ Chí Minh)
+* **Diễn giả:** Nguyễn Lâm Anh, Trần Phương Huyền, Phúc Khang, Huỳnh An Khương, Nguyễn Quốc Bảo (Thành viên AWS First Cloud AI Journey – FCAJ)
+* **Đơn vị tổ chức:** AWS First Cloud AI Journey (FCAJ) & AWS Study Group
 ---
 
 ### Nội dung nổi bật

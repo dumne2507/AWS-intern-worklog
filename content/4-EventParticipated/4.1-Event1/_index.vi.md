@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch sự kiện: Hành trình từ bản thiết kế AI đến hệ thống Production thực thụ với Amazon Bedrock & AgentCore
+# AWS Cloud Mastery: Xây dựng Amazon Bedrock Agent từ Prototype đến Production
 
 Tham gia buổi workshop chuyên đề thuộc chương trình **First Cloud Journey (FCJ) AI**, mình có dịp ngồi cùng hơn một trăm bạn sinh viên và thực tập sinh trong không khí rất sôi nổi và tập trung. Chương trình được dẫn dắt theo bốn phần nối tiếp nhau khá chặt chẽ, bắt đầu từ khoảng cách giữa làm AI thử nghiệm và vận hành thực tế (**The Gap**), đi qua bốn trụ cột kỹ thuật ngoài Model (**The Four Pillars**), đến kiến trúc giải pháp trên AWS (**The AWS Answer**), và khép lại bằng định hướng tương lai cho Agentic AI với **Amazon Bedrock AgentCore** (**The Road Ahead**).
 

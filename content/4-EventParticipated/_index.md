@@ -10,9 +10,10 @@ During my internship in the **First Cloud AI Journey (FCAJ)** program, I had the
 
 ### [Event 1: AWS Cloud Mastery: Building Amazon Bedrock Agents from Prototype to Production](4.1-Event1/)
 
-* **Event Name:** AWS Cloud Mastery: Building Amazon Bedrock Agents from Prototype to Production*
-* **Program:** First Cloud Journey (FCAJ) AI Technical Workshop
-* **Time:** Morning session (concluded around 12:00 PM), within the FCAJ Internship Program (09/2026 – 12/2026)
-* **Scale:** Over 100 participating students and interns
+* **Program:** Specialized Workshop under the First Cloud AI Journey (FCAJ) Program
+* **Topic:** Building Amazon Bedrock Agents: From Prototype to Production
+* **Date and Time:** Saturday Morning, November 14, 2026
 * **Role:** Attendee
-* **Key Topics:** Academic AI vs. Enterprise AI, Four Production Pillars (Security, Reliability, Scalability, Cost Optimization), AWS Reference Architecture (ECS Fargate, Bedrock, DynamoDB, CloudWatch, WAF), and Agentic AI with Amazon Bedrock AgentCore & Strands Agents SDK.
+* **Location:** AWS Vietnam Office, Ho Chi Minh City, Vietnam
+* **Speakers:** Nguyen Lam Anh, Tran Phuong Huyen, Phuc Khang, Huynh An Khuong, and Nguyen Quoc Bao (Members of the AWS First Cloud AI Journey - FCAJ Program)
+* **Organizers:** AWS First Cloud AI Journey (FCAJ) & AWS Study Group
